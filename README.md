@@ -18,6 +18,7 @@ Custom Nix packages with auto-updating sources via [nvfetcher](https://github.co
 | [pvetui](https://github.com/devnullvoid/pvetui) | Terminal UI for Proxmox VE | `1.4.5` |
 | [qylock](https://github.com/Darkkal44/qylock) | Qylock SDDM themes | `c2933f27b655a999911e6699e1b2c67e59cbd428` |
 | [rusty-path-of-building](https://github.com/meehl/rusty-path-of-building) | A cross-platform runtime for Path of Building and Path of Building 2 | `v0.3.5` |
+| [scalpel](https://github.com/scalpelpoe/scalpel) | Path of Exile 1 and 2 overlay and price checker | `1.0.7` |
 | [sf-mono-liga-bin](https://github.com/shaunsingh/SFMono-Nerd-Font-Ligaturized) | SFMono Nerd Font Ligaturized | `dc5a3e6fcc2e16ad476b7be3c3c17c2273b260ea` |
 | [sf-symbols](https://developer.apple.com/design/human-interface-guidelines/sf-symbols) | Tool that provides consistent, highly configurable symbols for apps | `7` |
 | [steam](https://store.steampowered.com/) | Steam client for macOS (self-updating bootstrapper) | `1.0` |

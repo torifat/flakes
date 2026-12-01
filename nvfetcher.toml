@@ -97,3 +97,8 @@ fetch.url = "https://media.steampowered.com/client/installer/steam.dmg"
 [steamcmd]
 src.manual = "1.0"
 fetch.url = "https://steamcdn-a.akamaihd.net/client/installer/steamcmd_osx.tar.gz"
+
+[scalpel]
+src.github = "scalpelpoe/scalpel"
+src.prefix = "v"
+fetch.url = "https://github.com/scalpelpoe/scalpel/releases/download/v$ver/Scalpel.AppImage"

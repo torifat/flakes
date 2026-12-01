@@ -2,3 +2,4 @@ result
 result-*
 .direnv
 keyfile.toml
+.agents/settings.local.json

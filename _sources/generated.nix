@@ -125,6 +125,14 @@
       };
     };
   };
+  scalpel = {
+    pname = "scalpel";
+    version = "1.0.7";
+    src = fetchurl {
+      url = "https://github.com/scalpelpoe/scalpel/releases/download/v1.0.7/Scalpel.AppImage";
+      sha256 = "sha256-WyLajsf70MPaum4lvzB7c/tq1/Oy/FtRPv0HYpVwRws=";
+    };
+  };
   sf-mono-liga-bin = {
     pname = "sf-mono-liga-bin";
     version = "dc5a3e6fcc2e16ad476b7be3c3c17c2273b260ea";
