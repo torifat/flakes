@@ -8,26 +8,26 @@
 {
   aeronaut = {
     pname = "aeronaut";
-    version = "0.1.8";
+    version = "0.1.9";
     src = fetchurl {
-      url = "https://github.com/torifat/aeronaut/releases/download/v0.1.8/Aeronaut-0.1.8.zip";
-      sha256 = "sha256-8PNcvkeUfID0uFBQqpOtX0qq8TK1zIBS2NoBoaNE2Tw=";
+      url = "https://github.com/torifat/aeronaut/releases/download/v0.1.9/Aeronaut-0.1.9.zip";
+      sha256 = "sha256-8+QONic9DY8VMIX3MilU+orYTd8K7412A+8BKCRTJeE=";
     };
   };
   awakened-poe-trade = {
     pname = "awakened-poe-trade";
-    version = "3.30.102";
+    version = "3.30.103";
     src = fetchurl {
-      url = "https://github.com/SnosMe/awakened-poe-trade/releases/download/v3.30.102/Awakened-PoE-Trade-3.30.102-universal.dmg";
-      sha256 = "sha256-1PfYqXfrwRxVsbJhv5AhdsiOSuOHwoNTadBFtXs+0K8=";
+      url = "https://github.com/SnosMe/awakened-poe-trade/releases/download/v3.30.103/Awakened-PoE-Trade-3.30.103-universal.dmg";
+      sha256 = "sha256-71dFjhAg9hvqWvJ53F/jEKZ7gkP6aZi00IRhuxO6MkE=";
     };
   };
   awakened-poe-trade-x86_64-linux = {
     pname = "awakened-poe-trade-x86_64-linux";
-    version = "3.30.102";
+    version = "3.30.103";
     src = fetchurl {
-      url = "https://github.com/SnosMe/awakened-poe-trade/releases/download/v3.30.102/Awakened-PoE-Trade-3.30.102.AppImage";
-      sha256 = "sha256-h/hTWuuvFvHX+lvFSWc8rAd5Eeylp3eZBDzWkWu7zGM=";
+      url = "https://github.com/SnosMe/awakened-poe-trade/releases/download/v3.30.103/Awakened-PoE-Trade-3.30.103.AppImage";
+      sha256 = "sha256-8O6uWAjkNuTM224U8tnAST84Pa7GHTNqsUjdY5KbBlI=";
     };
   };
   exiled-exchange-2 = {
@@ -64,18 +64,18 @@
   };
   prek = {
     pname = "prek";
-    version = "v0.5.12";
+    version = "v0.6.0";
     src = fetchurl {
-      url = "https://github.com/j178/prek/releases/download/v0.5.12/prek-aarch64-apple-darwin.tar.gz";
-      sha256 = "sha256-8VVFM0ckWk5BwBQqaJqwrYopl9V0e0pVcCVChtGimAc=";
+      url = "https://github.com/j178/prek/releases/download/v0.6.0/prek-aarch64-apple-darwin.tar.gz";
+      sha256 = "sha256-mMc/9hBpT6l5zOIebTiPeEEJUkZEpro/k53X4gly2B8=";
     };
   };
   prek-x86_64-linux = {
     pname = "prek-x86_64-linux";
-    version = "v0.5.12";
+    version = "v0.6.0";
     src = fetchurl {
-      url = "https://github.com/j178/prek/releases/download/v0.5.12/prek-x86_64-unknown-linux-gnu.tar.gz";
-      sha256 = "sha256-ZGwhcqnI47SzPsgD/QJ9Z57jMZ2zWiC1PdKiBvihV2M=";
+      url = "https://github.com/j178/prek/releases/download/v0.6.0/prek-x86_64-unknown-linux-gnu.tar.gz";
+      sha256 = "sha256-kDBsrusi2mM6NvxMTZofftof5S/D+YDGaXUz7WCOxbU=";
     };
   };
   pvetui = {
@@ -96,17 +96,17 @@
   };
   qylock = {
     pname = "qylock";
-    version = "c2933f27b655a999911e6699e1b2c67e59cbd428";
+    version = "3b4edd6343b6b5829133aa68de89e80dfb8566a3";
     src = fetchgit {
       url = "https://github.com/Darkkal44/qylock.git";
-      rev = "c2933f27b655a999911e6699e1b2c67e59cbd428";
+      rev = "3b4edd6343b6b5829133aa68de89e80dfb8566a3";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-uTPmmZ/khZVpImOGqgFKPqMtJ1M/GGvQxLsQ7Dk60JQ=";
+      sha256 = "sha256-fgGuam5jr1qb+iT8hZhklvI/GHIMt9Qglx66uKK6FM8=";
     };
-    date = "2026-11-04";
+    date = "2026-12-01";
   };
   rusty-path-of-building = {
     pname = "rusty-path-of-building";
@@ -173,10 +173,10 @@
   };
   tdarr-node = {
     pname = "tdarr-node";
-    version = "3.10.00";
+    version = "3.11.00";
     src = fetchurl {
-      url = "https://storage.tdarr.io/versions/3.10.00/linux_x64/Tdarr_Node.zip";
-      sha256 = "sha256-ZbHrKDYrCUgQ2s9AwF1CxQbTEfO8w/E3wnZyoVZnF0Y=";
+      url = "https://storage.tdarr.io/versions/3.11.00/linux_x64/Tdarr_Node.zip";
+      sha256 = "sha256-URVrHfYOTJy6iXtrvfKZWwbOGegpB6Te7BldEHqYJL8=";
     };
   };
   television = {
