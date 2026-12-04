@@ -12,11 +12,11 @@ Custom Nix packages with auto-updating sources via [nvfetcher](https://github.co
 | [exiled-exchange-2](https://kvan7.github.io/Exiled-Exchange-2) | Price checker overlay for Path of Exile 2 | `0.16.3` |
 | [gitstatusd-lite]() | Lightweight gitstatusd replacement for powerlevel10k | `0.1.0` |
 | [googlesans-code](https://github.com/googlefonts/googlesans-code) | Google Sans Code variable fonts (Roman + Italic) | `v7.001` |
-| [miaoyan](https://github.com/tw93/MiaoYan) | Lightweight Markdown app to help you write great sentences | `4.12.0` |
+| [miaoyan](https://github.com/tw93/MiaoYan) | Lightweight Markdown app to help you write great sentences | `4.13.0` |
 | [open-super-whisper](https://github.com/Starmel/OpenSuperWhisper) | macOS dictation app | `0.1.0` |
 | [prek](https://github.com/j178/prek) | Better pre-commit, re-engineered in Rust | `v0.6.0` |
 | [pvetui](https://github.com/devnullvoid/pvetui) | Terminal UI for Proxmox VE | `1.4.5` |
-| [qylock](https://github.com/Darkkal44/qylock) | Qylock SDDM themes | `3b4edd6343b6b5829133aa68de89e80dfb8566a3` |
+| [qylock](https://github.com/Darkkal44/qylock) | Qylock SDDM themes | `4bf1400a0383695fb6d3e12b28c35f996a3db9a4` |
 | [rusty-path-of-building](https://github.com/meehl/rusty-path-of-building) | A cross-platform runtime for Path of Building and Path of Building 2 | `v0.3.5` |
 | [scalpel](https://github.com/scalpelpoe/scalpel) | Path of Exile 1 and 2 overlay and price checker | `1.0.7` |
 | [sf-mono-liga-bin](https://github.com/shaunsingh/SFMono-Nerd-Font-Ligaturized) | SFMono Nerd Font Ligaturized | `dc5a3e6fcc2e16ad476b7be3c3c17c2273b260ea` |

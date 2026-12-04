@@ -83,11 +83,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-a9W+qWLfVGZofxL/zLLsKLDu8jZ5H5ljXeY76tuewF8=",
+            "sha256": "sha256-7Asp7kjkmz8i5uF+fbgyCyUeuGn7Vkj6CwbdRJupy7U=",
             "type": "url",
-            "url": "https://github.com/tw93/MiaoYan/releases/download/V4.12.0/MiaoYan_V4.12.0.zip"
+            "url": "https://github.com/tw93/MiaoYan/releases/download/V4.13.0/MiaoYan_V4.13.0.zip"
         },
-        "version": "4.12.0"
+        "version": "4.13.0"
     },
     "open-super-whisper": {
         "cargoLock": null,
@@ -166,7 +166,7 @@
     },
     "qylock": {
         "cargoLock": null,
-        "date": "2026-12-01",
+        "date": "2026-12-03",
         "extract": null,
         "name": "qylock",
         "passthru": null,
@@ -176,13 +176,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "3b4edd6343b6b5829133aa68de89e80dfb8566a3",
-            "sha256": "sha256-fgGuam5jr1qb+iT8hZhklvI/GHIMt9Qglx66uKK6FM8=",
+            "rev": "4bf1400a0383695fb6d3e12b28c35f996a3db9a4",
+            "sha256": "sha256-Wkcg1iyJQYo5UmrLfb6XxI7U6an4TUH+MdVY96EHeGA=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/Darkkal44/qylock.git"
         },
-        "version": "3b4edd6343b6b5829133aa68de89e80dfb8566a3"
+        "version": "4bf1400a0383695fb6d3e12b28c35f996a3db9a4"
     },
     "rusty-path-of-building": {
         "cargoLock": {

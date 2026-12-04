@@ -48,10 +48,10 @@
   };
   miaoyan = {
     pname = "miaoyan";
-    version = "4.12.0";
+    version = "4.13.0";
     src = fetchurl {
-      url = "https://github.com/tw93/MiaoYan/releases/download/V4.12.0/MiaoYan_V4.12.0.zip";
-      sha256 = "sha256-a9W+qWLfVGZofxL/zLLsKLDu8jZ5H5ljXeY76tuewF8=";
+      url = "https://github.com/tw93/MiaoYan/releases/download/V4.13.0/MiaoYan_V4.13.0.zip";
+      sha256 = "sha256-7Asp7kjkmz8i5uF+fbgyCyUeuGn7Vkj6CwbdRJupy7U=";
     };
   };
   open-super-whisper = {
@@ -96,17 +96,17 @@
   };
   qylock = {
     pname = "qylock";
-    version = "3b4edd6343b6b5829133aa68de89e80dfb8566a3";
+    version = "4bf1400a0383695fb6d3e12b28c35f996a3db9a4";
     src = fetchgit {
       url = "https://github.com/Darkkal44/qylock.git";
-      rev = "3b4edd6343b6b5829133aa68de89e80dfb8566a3";
+      rev = "4bf1400a0383695fb6d3e12b28c35f996a3db9a4";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-fgGuam5jr1qb+iT8hZhklvI/GHIMt9Qglx66uKK6FM8=";
+      sha256 = "sha256-Wkcg1iyJQYo5UmrLfb6XxI7U6an4TUH+MdVY96EHeGA=";
     };
-    date = "2026-12-01";
+    date = "2026-12-03";
   };
   rusty-path-of-building = {
     pname = "rusty-path-of-building";
