@@ -48,10 +48,10 @@
   };
   miaoyan = {
     pname = "miaoyan";
-    version = "4.13.0";
+    version = "4.14.0";
     src = fetchurl {
-      url = "https://github.com/tw93/MiaoYan/releases/download/V4.13.0/MiaoYan_V4.13.0.zip";
-      sha256 = "sha256-7Asp7kjkmz8i5uF+fbgyCyUeuGn7Vkj6CwbdRJupy7U=";
+      url = "https://github.com/tw93/MiaoYan/releases/download/V4.14.0/MiaoYan_V4.14.0.zip";
+      sha256 = "sha256-uGUVpAGCCbNHVRcnHPrPrDVqqkv+6IYv2Korj8clVBA=";
     };
   };
   open-super-whisper = {
@@ -64,18 +64,18 @@
   };
   prek = {
     pname = "prek";
-    version = "v0.6.0";
+    version = "v0.6.1";
     src = fetchurl {
-      url = "https://github.com/j178/prek/releases/download/v0.6.0/prek-aarch64-apple-darwin.tar.gz";
-      sha256 = "sha256-mMc/9hBpT6l5zOIebTiPeEEJUkZEpro/k53X4gly2B8=";
+      url = "https://github.com/j178/prek/releases/download/v0.6.1/prek-aarch64-apple-darwin.tar.gz";
+      sha256 = "sha256-61+7MKPmbwxXTcKqJFkVGAmkfFJj+ZefIKmpkQNkQeg=";
     };
   };
   prek-x86_64-linux = {
     pname = "prek-x86_64-linux";
-    version = "v0.6.0";
+    version = "v0.6.1";
     src = fetchurl {
-      url = "https://github.com/j178/prek/releases/download/v0.6.0/prek-x86_64-unknown-linux-gnu.tar.gz";
-      sha256 = "sha256-kDBsrusi2mM6NvxMTZofftof5S/D+YDGaXUz7WCOxbU=";
+      url = "https://github.com/j178/prek/releases/download/v0.6.1/prek-x86_64-unknown-linux-gnu.tar.gz";
+      sha256 = "sha256-SyJ8O2xtDLpmOXGx4K1anBDq4MxAv1aQd4IB4IvlybU=";
     };
   };
   pvetui = {
@@ -198,10 +198,10 @@
   };
   worktrunk = {
     pname = "worktrunk";
-    version = "v0.83.0";
+    version = "v0.84.0";
     src = fetchurl {
-      url = "https://github.com/max-sixty/worktrunk/releases/download/v0.83.0/worktrunk-aarch64-apple-darwin.tar.xz";
-      sha256 = "sha256-XkiQiWcrVTtid1lYde80ed8BF1UVMCHITe+Q7dru97g=";
+      url = "https://github.com/max-sixty/worktrunk/releases/download/v0.84.0/worktrunk-aarch64-apple-darwin.tar.xz";
+      sha256 = "sha256-q5liFvEsV4A6eRzdlLGbRrwxEMmuCRSVEr6Cusn4vtY=";
     };
   };
 }

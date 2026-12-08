@@ -12,9 +12,9 @@ Custom Nix packages with auto-updating sources via [nvfetcher](https://github.co
 | [exiled-exchange-2](https://kvan7.github.io/Exiled-Exchange-2) | Price checker overlay for Path of Exile 2 | `0.16.3` |
 | [gitstatusd-lite]() | Lightweight gitstatusd replacement for powerlevel10k | `0.1.0` |
 | [googlesans-code](https://github.com/googlefonts/googlesans-code) | Google Sans Code variable fonts (Roman + Italic) | `v7.001` |
-| [miaoyan](https://github.com/tw93/MiaoYan) | Lightweight Markdown app to help you write great sentences | `4.13.0` |
+| [miaoyan](https://github.com/tw93/MiaoYan) | Lightweight Markdown app to help you write great sentences | `4.14.0` |
 | [open-super-whisper](https://github.com/Starmel/OpenSuperWhisper) | macOS dictation app | `0.1.0` |
-| [prek](https://github.com/j178/prek) | Better pre-commit, re-engineered in Rust | `v0.6.0` |
+| [prek](https://github.com/j178/prek) | Better pre-commit, re-engineered in Rust | `v0.6.1` |
 | [pvetui](https://github.com/devnullvoid/pvetui) | Terminal UI for Proxmox VE | `1.4.5` |
 | [qylock](https://github.com/Darkkal44/qylock) | Qylock SDDM themes | `4bf1400a0383695fb6d3e12b28c35f996a3db9a4` |
 | [rusty-path-of-building](https://github.com/meehl/rusty-path-of-building) | A cross-platform runtime for Path of Building and Path of Building 2 | `v0.3.5` |
@@ -25,7 +25,7 @@ Custom Nix packages with auto-updating sources via [nvfetcher](https://github.co
 | [steamcmd](https://developer.valvesoftware.com/wiki/SteamCMD) | Steam command-line tools for macOS (self-updating bootstrapper; x86_64 via Rosetta) | `1.0` |
 | [tdarr-node](https://tdarr.io) | Distributed transcode automation | `3.11.00` |
 | [television](https://github.com/alexpasmantier/television) | Blazingly fast general purpose fuzzy finder TUI | `0.15.9` |
-| [worktrunk](https://github.com/max-sixty/worktrunk) | Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows | `v0.83.0` |
+| [worktrunk](https://github.com/max-sixty/worktrunk) | Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows | `v0.84.0` |
 <!-- pkgs end -->
 
 ## Usage
