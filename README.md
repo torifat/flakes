@@ -18,12 +18,12 @@ Custom Nix packages with auto-updating sources via [nvfetcher](https://github.co
 | [pvetui](https://github.com/devnullvoid/pvetui) | Terminal UI for Proxmox VE | `1.4.5` |
 | [qylock](https://github.com/Darkkal44/qylock) | Qylock SDDM themes | `4bf1400a0383695fb6d3e12b28c35f996a3db9a4` |
 | [rusty-path-of-building](https://github.com/meehl/rusty-path-of-building) | A cross-platform runtime for Path of Building and Path of Building 2 | `v0.3.5` |
-| [scalpel](https://github.com/scalpelpoe/scalpel) | Path of Exile 1 and 2 overlay and price checker | `1.0.7` |
+| [scalpel](https://github.com/scalpelpoe/scalpel) | Path of Exile 1 and 2 overlay and price checker | `1.0.8` |
 | [sf-mono-liga-bin](https://github.com/shaunsingh/SFMono-Nerd-Font-Ligaturized) | SFMono Nerd Font Ligaturized | `dc5a3e6fcc2e16ad476b7be3c3c17c2273b260ea` |
 | [sf-symbols](https://developer.apple.com/design/human-interface-guidelines/sf-symbols) | Tool that provides consistent, highly configurable symbols for apps | `7` |
 | [steam](https://store.steampowered.com/) | Steam client for macOS (self-updating bootstrapper) | `1.0` |
 | [steamcmd](https://developer.valvesoftware.com/wiki/SteamCMD) | Steam command-line tools for macOS (self-updating bootstrapper; x86_64 via Rosetta) | `1.0` |
-| [tdarr-node](https://tdarr.io) | Distributed transcode automation | `3.11.00` |
+| [tdarr-node](https://tdarr.io) | Distributed transcode automation | `3.12.00` |
 | [television](https://github.com/alexpasmantier/television) | Blazingly fast general purpose fuzzy finder TUI | `0.15.9` |
 | [worktrunk](https://github.com/max-sixty/worktrunk) | Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows | `v0.84.0` |
 <!-- pkgs end -->

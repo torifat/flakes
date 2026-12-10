@@ -221,11 +221,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-WyLajsf70MPaum4lvzB7c/tq1/Oy/FtRPv0HYpVwRws=",
+            "sha256": "sha256-ivkhbuKkRAP6Mb9REeyIszn4WKsmQypPHQeB9YZXhOA=",
             "type": "url",
-            "url": "https://github.com/scalpelpoe/scalpel/releases/download/v1.0.7/Scalpel.AppImage"
+            "url": "https://github.com/scalpelpoe/scalpel/releases/download/v1.0.8/Scalpel.AppImage"
         },
-        "version": "1.0.7"
+        "version": "1.0.8"
     },
     "sf-mono-liga-bin": {
         "cargoLock": null,
@@ -301,11 +301,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-URVrHfYOTJy6iXtrvfKZWwbOGegpB6Te7BldEHqYJL8=",
+            "sha256": "sha256-VyOKvWlX3FYNI//+1spR0BdGsjh6r7rPKbvN+KQC/n8=",
             "type": "url",
-            "url": "https://storage.tdarr.io/versions/3.11.00/linux_x64/Tdarr_Node.zip"
+            "url": "https://storage.tdarr.io/versions/3.12.00/linux_x64/Tdarr_Node.zip"
         },
-        "version": "3.11.00"
+        "version": "3.12.00"
     },
     "television": {
         "cargoLock": {

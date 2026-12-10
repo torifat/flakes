@@ -127,10 +127,10 @@
   };
   scalpel = {
     pname = "scalpel";
-    version = "1.0.7";
+    version = "1.0.8";
     src = fetchurl {
-      url = "https://github.com/scalpelpoe/scalpel/releases/download/v1.0.7/Scalpel.AppImage";
-      sha256 = "sha256-WyLajsf70MPaum4lvzB7c/tq1/Oy/FtRPv0HYpVwRws=";
+      url = "https://github.com/scalpelpoe/scalpel/releases/download/v1.0.8/Scalpel.AppImage";
+      sha256 = "sha256-ivkhbuKkRAP6Mb9REeyIszn4WKsmQypPHQeB9YZXhOA=";
     };
   };
   sf-mono-liga-bin = {
@@ -173,10 +173,10 @@
   };
   tdarr-node = {
     pname = "tdarr-node";
-    version = "3.11.00";
+    version = "3.12.00";
     src = fetchurl {
-      url = "https://storage.tdarr.io/versions/3.11.00/linux_x64/Tdarr_Node.zip";
-      sha256 = "sha256-URVrHfYOTJy6iXtrvfKZWwbOGegpB6Te7BldEHqYJL8=";
+      url = "https://storage.tdarr.io/versions/3.12.00/linux_x64/Tdarr_Node.zip";
+      sha256 = "sha256-VyOKvWlX3FYNI//+1spR0BdGsjh6r7rPKbvN+KQC/n8=";
     };
   };
   television = {
