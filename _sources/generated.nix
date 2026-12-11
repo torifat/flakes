@@ -110,16 +110,16 @@
   };
   rusty-path-of-building = {
     pname = "rusty-path-of-building";
-    version = "v0.3.5";
+    version = "v0.3.6";
     src = fetchFromGitHub {
       owner = "meehl";
       repo = "rusty-path-of-building";
-      rev = "v0.3.5";
+      rev = "v0.3.6";
       fetchSubmodules = false;
-      sha256 = "sha256-w+mbPFus+a91wZsCxK/vlQjnwHEjTeRKJK7MRUbelTw=";
+      sha256 = "sha256-g2dKUFE/MtkdopelWEZCtHMFKPGewiyL/B93lpyn7Hw=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-w+mbPFus+a91wZsCxK_vlQjnwHEjTeRKJK7MRUbelTw=/Cargo.lock";
+      lockFile = ./. + "/sha256-g2dKUFE_MtkdopelWEZCtHMFKPGewiyL_B93lpyn7Hw=/Cargo.lock";
       outputHashes = {
         "luautf8-rs-0.1.0" = "sha256-RCHy/oOUQbeSVnvGDORMVsxmAHRJSxMb3uQFWg5/HoQ=";
       };
