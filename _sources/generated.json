@@ -53,11 +53,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-aAHFELdlL7cccpzAW9ROHF1hZDAnQGTLLtDonS0CT2Q=",
+            "sha256": "sha256-tBDbGqngR2x8RDKdE9EeaufJ/mhk68kM6CNJ2UV/qGw=",
             "type": "url",
-            "url": "https://github.com/Kvan7/Exiled-Exchange-2/releases/download/v0.16.3/Exiled-Exchange-2-0.16.3.AppImage"
+            "url": "https://github.com/Kvan7/Exiled-Exchange-2/releases/download/v0.16.5/Exiled-Exchange-2-0.16.5.AppImage"
         },
-        "version": "0.16.3"
+        "version": "0.16.5"
     },
     "googlesans-code": {
         "cargoLock": null,
@@ -187,7 +187,7 @@
     "rusty-path-of-building": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-g2dKUFE_MtkdopelWEZCtHMFKPGewiyL_B93lpyn7Hw=/Cargo.lock",
+                "sha256-lBFymtahWazHeVYte3E9UOjNvTew9zdLXc6huSPXDak=/Cargo.lock",
                 {
                     "luautf8-rs-0.1.0": "sha256-RCHy/oOUQbeSVnvGDORMVsxmAHRJSxMb3uQFWg5/HoQ="
                 }
@@ -205,12 +205,12 @@
             "name": null,
             "owner": "meehl",
             "repo": "rusty-path-of-building",
-            "rev": "v0.3.6",
-            "sha256": "sha256-g2dKUFE/MtkdopelWEZCtHMFKPGewiyL/B93lpyn7Hw=",
+            "rev": "v0.3.7",
+            "sha256": "sha256-lBFymtahWazHeVYte3E9UOjNvTew9zdLXc6huSPXDak=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.3.6"
+        "version": "v0.3.7"
     },
     "scalpel": {
         "cargoLock": null,

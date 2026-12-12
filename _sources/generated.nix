@@ -32,10 +32,10 @@
   };
   exiled-exchange-2 = {
     pname = "exiled-exchange-2";
-    version = "0.16.3";
+    version = "0.16.5";
     src = fetchurl {
-      url = "https://github.com/Kvan7/Exiled-Exchange-2/releases/download/v0.16.3/Exiled-Exchange-2-0.16.3.AppImage";
-      sha256 = "sha256-aAHFELdlL7cccpzAW9ROHF1hZDAnQGTLLtDonS0CT2Q=";
+      url = "https://github.com/Kvan7/Exiled-Exchange-2/releases/download/v0.16.5/Exiled-Exchange-2-0.16.5.AppImage";
+      sha256 = "sha256-tBDbGqngR2x8RDKdE9EeaufJ/mhk68kM6CNJ2UV/qGw=";
     };
   };
   googlesans-code = {
@@ -110,16 +110,16 @@
   };
   rusty-path-of-building = {
     pname = "rusty-path-of-building";
-    version = "v0.3.6";
+    version = "v0.3.7";
     src = fetchFromGitHub {
       owner = "meehl";
       repo = "rusty-path-of-building";
-      rev = "v0.3.6";
+      rev = "v0.3.7";
       fetchSubmodules = false;
-      sha256 = "sha256-g2dKUFE/MtkdopelWEZCtHMFKPGewiyL/B93lpyn7Hw=";
+      sha256 = "sha256-lBFymtahWazHeVYte3E9UOjNvTew9zdLXc6huSPXDak=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-g2dKUFE_MtkdopelWEZCtHMFKPGewiyL_B93lpyn7Hw=/Cargo.lock";
+      lockFile = ./. + "/sha256-lBFymtahWazHeVYte3E9UOjNvTew9zdLXc6huSPXDak=/Cargo.lock";
       outputHashes = {
         "luautf8-rs-0.1.0" = "sha256-RCHy/oOUQbeSVnvGDORMVsxmAHRJSxMb3uQFWg5/HoQ=";
       };
