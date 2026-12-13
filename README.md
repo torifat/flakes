@@ -15,7 +15,7 @@ Custom Nix packages with auto-updating sources via [nvfetcher](https://github.co
 | [miaoyan](https://github.com/tw93/MiaoYan) | Lightweight Markdown app to help you write great sentences | `4.14.0` |
 | [open-super-whisper](https://github.com/Starmel/OpenSuperWhisper) | macOS dictation app | `0.1.0` |
 | [prek](https://github.com/j178/prek) | Better pre-commit, re-engineered in Rust | `v0.6.1` |
-| [pvetui](https://github.com/devnullvoid/pvetui) | Terminal UI for Proxmox VE | `1.4.5` |
+| [pvetui](https://github.com/devnullvoid/pvetui) | Terminal UI for Proxmox VE | `1.4.6` |
 | [qylock](https://github.com/Darkkal44/qylock) | Qylock SDDM themes | `4bf1400a0383695fb6d3e12b28c35f996a3db9a4` |
 | [rusty-path-of-building](https://github.com/meehl/rusty-path-of-building) | A cross-platform runtime for Path of Building and Path of Building 2 | `v0.3.7` |
 | [scalpel](https://github.com/scalpelpoe/scalpel) | Path of Exile 1 and 2 overlay and price checker | `1.0.8` |

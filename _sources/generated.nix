@@ -80,18 +80,18 @@
   };
   pvetui = {
     pname = "pvetui";
-    version = "1.4.5";
+    version = "1.4.6";
     src = fetchurl {
-      url = "https://github.com/devnullvoid/pvetui/releases/download/v1.4.5/pvetui_1.4.5_darwin_arm64.tar.gz";
-      sha256 = "sha256-ma9PvaC6Rm4cx7p2QHn2tZtPWqXiK6WdvFMCKLKWui8=";
+      url = "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_darwin_arm64.tar.gz";
+      sha256 = "sha256-IiAeFRn8n2shbMHo99HOgQ7oMf2ObK1w3qqLpcyie1M=";
     };
   };
   pvetui-x86_64-linux = {
     pname = "pvetui-x86_64-linux";
-    version = "1.4.5";
+    version = "1.4.6";
     src = fetchurl {
-      url = "https://github.com/devnullvoid/pvetui/releases/download/v1.4.5/pvetui_1.4.5_linux_amd64.tar.gz";
-      sha256 = "sha256-DoFCxMBr7c9pnNdYMtbl071Ul8RzgSNcKkoFnUPS8fc=";
+      url = "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_amd64.tar.gz";
+      sha256 = "sha256-zn9JpNFZVB10/9amLoJqY7iNwVXOwvqBew9U4IMghoc=";
     };
   };
   qylock = {
