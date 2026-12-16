@@ -8,10 +8,10 @@
 {
   aeronaut = {
     pname = "aeronaut";
-    version = "0.1.9";
+    version = "0.1.10";
     src = fetchurl {
-      url = "https://github.com/torifat/aeronaut/releases/download/v0.1.9/Aeronaut-0.1.9.zip";
-      sha256 = "sha256-8+QONic9DY8VMIX3MilU+orYTd8K7412A+8BKCRTJeE=";
+      url = "https://github.com/torifat/aeronaut/releases/download/v0.1.10/Aeronaut-0.1.10.zip";
+      sha256 = "sha256-R7QJD7sSVXoC2TWtWYAYKO6jOwkjXbuj1zv6WnXg2To=";
     };
   };
   awakened-poe-trade = {
@@ -127,10 +127,10 @@
   };
   scalpel = {
     pname = "scalpel";
-    version = "1.0.8";
+    version = "1.0.9";
     src = fetchurl {
-      url = "https://github.com/scalpelpoe/scalpel/releases/download/v1.0.8/Scalpel.AppImage";
-      sha256 = "sha256-ivkhbuKkRAP6Mb9REeyIszn4WKsmQypPHQeB9YZXhOA=";
+      url = "https://github.com/scalpelpoe/scalpel/releases/download/v1.0.9/Scalpel.AppImage";
+      sha256 = "sha256-1sXuDY2JUXpP+Gypy4KHcIsHhdnaJbni2ToyacsMF0Q=";
     };
   };
   sf-mono-liga-bin = {
@@ -173,10 +173,10 @@
   };
   tdarr-node = {
     pname = "tdarr-node";
-    version = "3.12.00";
+    version = "3.13.00";
     src = fetchurl {
-      url = "https://storage.tdarr.io/versions/3.12.00/linux_x64/Tdarr_Node.zip";
-      sha256 = "sha256-VyOKvWlX3FYNI//+1spR0BdGsjh6r7rPKbvN+KQC/n8=";
+      url = "https://storage.tdarr.io/versions/3.13.00/linux_x64/Tdarr_Node.zip";
+      sha256 = "sha256-zfSR6sreEjMKoca05f9FYUFoLTllPSozUDsaxktG13M=";
     };
   };
   television = {
@@ -198,10 +198,10 @@
   };
   worktrunk = {
     pname = "worktrunk";
-    version = "v0.84.0";
+    version = "v0.85.1";
     src = fetchurl {
-      url = "https://github.com/max-sixty/worktrunk/releases/download/v0.84.0/worktrunk-aarch64-apple-darwin.tar.xz";
-      sha256 = "sha256-q5liFvEsV4A6eRzdlLGbRrwxEMmuCRSVEr6Cusn4vtY=";
+      url = "https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-aarch64-apple-darwin.tar.xz";
+      sha256 = "sha256-WOUYLRFr4S/Zstensjk6jeBhVO8D4/oqqbPpYZmV61M=";
     };
   };
 }
