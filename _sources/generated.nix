@@ -173,10 +173,10 @@
   };
   tdarr-node = {
     pname = "tdarr-node";
-    version = "3.13.00";
+    version = "3.14.00";
     src = fetchurl {
-      url = "https://storage.tdarr.io/versions/3.13.00/linux_x64/Tdarr_Node.zip";
-      sha256 = "sha256-zfSR6sreEjMKoca05f9FYUFoLTllPSozUDsaxktG13M=";
+      url = "https://storage.tdarr.io/versions/3.14.00/linux_x64/Tdarr_Node.zip";
+      sha256 = "sha256-RpmGNXZRRRDjFklUzMmisvqPjq1+oAiViufKlR1X2TU=";
     };
   };
   television = {

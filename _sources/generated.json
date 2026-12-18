@@ -301,11 +301,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-zfSR6sreEjMKoca05f9FYUFoLTllPSozUDsaxktG13M=",
+            "sha256": "sha256-RpmGNXZRRRDjFklUzMmisvqPjq1+oAiViufKlR1X2TU=",
             "type": "url",
-            "url": "https://storage.tdarr.io/versions/3.13.00/linux_x64/Tdarr_Node.zip"
+            "url": "https://storage.tdarr.io/versions/3.14.00/linux_x64/Tdarr_Node.zip"
         },
-        "version": "3.13.00"
+        "version": "3.14.00"
     },
     "television": {
         "cargoLock": {
