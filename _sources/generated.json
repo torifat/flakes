@@ -143,11 +143,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-IiAeFRn8n2shbMHo99HOgQ7oMf2ObK1w3qqLpcyie1M=",
+            "sha256": "sha256-BMbaRTOecKxMhliOfwmteI5R/aGxCqyryfsJtpZ6nmM=",
             "type": "url",
-            "url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_darwin_arm64.tar.gz"
+            "url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_darwin_arm64.tar.gz"
         },
-        "version": "1.4.6"
+        "version": "1.4.7"
     },
     "pvetui-x86_64-linux": {
         "cargoLock": null,
@@ -158,11 +158,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-zn9JpNFZVB10/9amLoJqY7iNwVXOwvqBew9U4IMghoc=",
+            "sha256": "sha256-qE/tJza2nAPd6Ri2sVjsZHk69cyJkh7vnwjQdEXSVN0=",
             "type": "url",
-            "url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.6/pvetui_1.4.6_linux_amd64.tar.gz"
+            "url": "https://github.com/devnullvoid/pvetui/releases/download/v1.4.7/pvetui_1.4.7_linux_amd64.tar.gz"
         },
-        "version": "1.4.6"
+        "version": "1.4.7"
     },
     "qylock": {
         "cargoLock": null,
