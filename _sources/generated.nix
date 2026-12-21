@@ -64,18 +64,18 @@
   };
   prek = {
     pname = "prek";
-    version = "v0.6.1";
+    version = "v0.6.2";
     src = fetchurl {
-      url = "https://github.com/j178/prek/releases/download/v0.6.1/prek-aarch64-apple-darwin.tar.gz";
-      sha256 = "sha256-61+7MKPmbwxXTcKqJFkVGAmkfFJj+ZefIKmpkQNkQeg=";
+      url = "https://github.com/j178/prek/releases/download/v0.6.2/prek-aarch64-apple-darwin.tar.gz";
+      sha256 = "sha256-geGdiJawh4YIQ3PzeoUYHfmXLH8MyO1O/R9wNOP2S8U=";
     };
   };
   prek-x86_64-linux = {
     pname = "prek-x86_64-linux";
-    version = "v0.6.1";
+    version = "v0.6.2";
     src = fetchurl {
-      url = "https://github.com/j178/prek/releases/download/v0.6.1/prek-x86_64-unknown-linux-gnu.tar.gz";
-      sha256 = "sha256-SyJ8O2xtDLpmOXGx4K1anBDq4MxAv1aQd4IB4IvlybU=";
+      url = "https://github.com/j178/prek/releases/download/v0.6.2/prek-x86_64-unknown-linux-gnu.tar.gz";
+      sha256 = "sha256-+3mrVYHnrsUrsTxeAJA8cfji51Aq+dSwpUKCKc1zXgA=";
     };
   };
   pvetui = {
