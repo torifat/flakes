@@ -48,10 +48,10 @@
   };
   miaoyan = {
     pname = "miaoyan";
-    version = "4.14.0";
+    version = "4.16.0";
     src = fetchurl {
-      url = "https://github.com/tw93/MiaoYan/releases/download/V4.14.0/MiaoYan_V4.14.0.zip";
-      sha256 = "sha256-uGUVpAGCCbNHVRcnHPrPrDVqqkv+6IYv2Korj8clVBA=";
+      url = "https://github.com/tw93/MiaoYan/releases/download/V4.16.0/MiaoYan_V4.16.0.zip";
+      sha256 = "sha256-2mJGjwa0TljplyEUhar1IAdAraduyWUL+PGHmppg/QM=";
     };
   };
   open-super-whisper = {
