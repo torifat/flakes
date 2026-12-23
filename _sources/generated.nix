@@ -48,10 +48,10 @@
   };
   miaoyan = {
     pname = "miaoyan";
-    version = "4.16.0";
+    version = "4.17.0";
     src = fetchurl {
-      url = "https://github.com/tw93/MiaoYan/releases/download/V4.16.0/MiaoYan_V4.16.0.zip";
-      sha256 = "sha256-2mJGjwa0TljplyEUhar1IAdAraduyWUL+PGHmppg/QM=";
+      url = "https://github.com/tw93/MiaoYan/releases/download/V4.17.0/MiaoYan_V4.17.0.zip";
+      sha256 = "sha256-w7U4TFe/zQVtLEZbudXhr+cZNzA6xO4yeQXFRzYU11w=";
     };
   };
   open-super-whisper = {
@@ -127,10 +127,10 @@
   };
   scalpel = {
     pname = "scalpel";
-    version = "1.0.9";
+    version = "1.1.0";
     src = fetchurl {
-      url = "https://github.com/scalpelpoe/scalpel/releases/download/v1.0.9/Scalpel.AppImage";
-      sha256 = "sha256-1sXuDY2JUXpP+Gypy4KHcIsHhdnaJbni2ToyacsMF0Q=";
+      url = "https://github.com/scalpelpoe/scalpel/releases/download/v1.1.0/Scalpel.AppImage";
+      sha256 = "sha256-YGPz65vTc46JwBgnNdvSsA76tuiQdBaCjq5hl7tnm3g=";
     };
   };
   sf-mono-liga-bin = {
