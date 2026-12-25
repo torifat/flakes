@@ -83,11 +83,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-w7U4TFe/zQVtLEZbudXhr+cZNzA6xO4yeQXFRzYU11w=",
+            "sha256": "sha256-kcVwnETx7HkqY3RDHA8wOp88gtR7xR8f3se5JzCR3dY=",
             "type": "url",
-            "url": "https://github.com/tw93/MiaoYan/releases/download/V4.17.0/MiaoYan_V4.17.0.zip"
+            "url": "https://github.com/tw93/MiaoYan/releases/download/V4.18.0/MiaoYan_V4.18.0.zip"
         },
-        "version": "4.17.0"
+        "version": "4.18.0"
     },
     "open-super-whisper": {
         "cargoLock": null,
