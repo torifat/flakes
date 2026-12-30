@@ -198,10 +198,10 @@
   };
   worktrunk = {
     pname = "worktrunk";
-    version = "v0.85.1";
+    version = "v0.86.0";
     src = fetchurl {
-      url = "https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-aarch64-apple-darwin.tar.xz";
-      sha256 = "sha256-WOUYLRFr4S/Zstensjk6jeBhVO8D4/oqqbPpYZmV61M=";
+      url = "https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-aarch64-apple-darwin.tar.xz";
+      sha256 = "sha256-m2HpH8gljnEo46FqeNl+XEVj7yfNO1Pjckk5wLY3hH4=";
     };
   };
 }
