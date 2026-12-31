@@ -32,10 +32,10 @@
   };
   exiled-exchange-2 = {
     pname = "exiled-exchange-2";
-    version = "1.0.105";
+    version = "1.0.106";
     src = fetchurl {
-      url = "https://github.com/Kvan7/Exiled-Exchange-2/releases/download/v1.0.105/Exiled-Exchange-2-1.0.105.AppImage";
-      sha256 = "sha256-Kz4pqJ2Jq+NlNnvWzZCYSC7Vlc+xWA6ZWMFDCMnv+QY=";
+      url = "https://github.com/Kvan7/Exiled-Exchange-2/releases/download/v1.0.106/Exiled-Exchange-2-1.0.106.AppImage";
+      sha256 = "sha256-+5SgXTn1NyaOItVq32vJT//FfWYeVjZg04TYSq/xVCk=";
     };
   };
   googlesans-code = {
